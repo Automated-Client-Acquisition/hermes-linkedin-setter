@@ -37,7 +37,6 @@ The installer will prompt you for:
 | `TELEGRAM_HOME_CHAT_ID` | Your Telegram chat ID |
 | `OPENAI_API_KEY` | For draft generation |
 | `DEEPSEEK_API_KEY` | (optional) For LLM ICP scoring |
-
 After install, activate the profile:
 
 ```bash

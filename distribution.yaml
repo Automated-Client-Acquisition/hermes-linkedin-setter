@@ -44,10 +44,6 @@ env_requires:
     description: "DeepSeek API key for LLM ICP scoring"
     url: "https://platform.deepseek.com/"
     required: false
-  - name: FAL_KEY
-    description: "FAL API key for image generation (brand slides, profile images)"
-    url: "https://fal.ai/dashboard/keys"
-    required: false
   - name: CAMOFOX_URL
     description: "Camofox/browser automation service URL"
     default: "http://localhost:9377"
