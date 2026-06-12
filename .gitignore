@@ -1,0 +1,28 @@
+# User-owned — never tracked
+.env
+auth.json
+state.db
+state.db-*
+memories/
+sessions/
+logs/
+workspace/
+home/
+plans/
+image_cache/
+audio_cache/
+browser_screenshots/
+checkpoints/
+sandboxes/
+backups/
+cache/
+node_modules/
+data/conversations.db
+data/conversations.db-*
+data/telegram_poller_offset.json
+.linkedin-throttle.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo

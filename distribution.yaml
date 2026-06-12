@@ -1,0 +1,61 @@
+name: linkedin-setter
+version: 1.0.0
+description: >-
+  Autonomous LinkedIn DM Setter for ACA — full pipeline from lead sourcing
+  to booked calls. Sources leads, scores against ICP, sends blank connection
+  requests, detects acceptances, drafts personalized openers, manages
+  conversations through a 9-stage state machine, and books qualified calls.
+
+  Includes:
+  - 6 LinkedIn skills (prospecting, outreach, CRM, reporting, GTM-OS, base role)
+  - 23 Python scripts for the full operation pipeline
+  - 8 cron jobs (reply monitor, connection sender, approval gate, etc.)
+  - SQLite-based conversation database
+  - Unipile integration for LinkedIn messaging
+  - Telegram approval gate for human-in-the-loop draft approval
+author: Automated Client Acquisition
+
+hermes_requires: ">=0.12.0"
+
+env_requires:
+  - name: UNIPILE_API_KEY
+    description: "Unipile API key — connects LinkedIn accounts for DM sending"
+    url: "https://developer.unipile.com/"
+    required: true
+  - name: UNIPILE_BASE_URL
+    description: "Unipile API base URL (e.g. https://api13.unipile.com:14389/api/v1)"
+    required: true
+    default: "https://api13.unipile.com:14389/api/v1"
+  - name: UNIPILE_LINKEDIN_ACCOUNT_ID
+    description: "Your connected LinkedIn account ID in Unipile"
+    required: true
+  - name: TELEGRAM_BOT_TOKEN
+    description: "Telegram bot token for the approval gate (Cedric approves drafts here)"
+    url: "https://t.me/BotFather"
+    required: true
+  - name: TELEGRAM_HOME_CHAT_ID
+    description: "Your Telegram chat ID where approval messages are sent"
+    required: true
+  - name: OPENAI_API_KEY
+    description: "OpenAI API key — used by draft generation scripts"
+    url: "https://platform.openai.com/api-keys"
+    required: true
+  - name: DEEPSEEK_API_KEY
+    description: "DeepSeek API key for LLM ICP scoring"
+    url: "https://platform.deepseek.com/"
+    required: false
+  - name: FAL_KEY
+    description: "FAL API key for image generation (brand slides, profile images)"
+    url: "https://fal.ai/dashboard/keys"
+    required: false
+  - name: CAMOFOX_URL
+    description: "Camofox/browser automation service URL"
+    default: "http://localhost:9377"
+    required: false
+
+distribution_owned:
+  - SOUL.md
+  - config.yaml
+  - skills/
+  - scripts/
+  - cron/
